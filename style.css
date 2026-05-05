@@ -93,7 +93,7 @@ body {
 .intro {
   margin: 0 auto 28px;
   max-width: 660px;
-  color: blue;
+  color: var(--muted);
   text-align: center;
   line-height: 1.8;
 }
